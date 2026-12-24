@@ -1,0 +1,9 @@
+{
+  "name": "DropWatch",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/9-7-8/LC_DropWatch",
+  "description": "Diagnostic: traces item grab/drop calls and names the code a frozen game is stuck in.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
